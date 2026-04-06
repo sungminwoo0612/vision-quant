@@ -1,0 +1,19 @@
+[project]
+name = "awesome-yolo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11.14"
+dependencies = [
+    "ultralytics>=8.4.33",
+    "torch>=2.5.0",
+    "torchvision>=0.20.0",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu124" }
+torchvision = { index = "pytorch-cu124" }
+
+[[tool.uv.indexes]]
+name = "pytorch-cu124"
+url = "https://download.pytorch.org/whl/cu124"
